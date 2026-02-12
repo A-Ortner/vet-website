@@ -1,0 +1,28 @@
+.footer {
+    height: 5rem;
+    background-color: rgb(68, 68, 68);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    padding: 0 5rem 0 5rem;
+}
+
+.copyright {
+    display: flex;
+    align-items: center;
+
+}
+
+.fa-copyright {
+    margin-right: 0.5rem;
+}
+
+.footer > a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer > a:hover{
+    text-decoration: underline;
+}
