@@ -1,2 +1,9 @@
-<p>home works!</p>
-<text-image-card [text] = "'test test test'" [image]="'assets/HeidrunErnstOrtner.JPG'" [title]="'Willkommen!'"></text-image-card >
+<div class="container">
+
+@if(page$ | async; as page){
+<text-image-card class="welcome" [text] = "page.content" [image]="page.image" [title]="page.title"></text-image-card >
+}
+
+<div class="vl"></div>
+<side-bar class="side-bar"></side-bar>
+</div>

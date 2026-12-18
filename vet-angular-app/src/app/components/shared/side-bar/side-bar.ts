@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 
 @Component({
-  selector: 'app-side-bar',
+  selector: 'side-bar',
   imports: [],
   templateUrl: './side-bar.html',
   styleUrl: './side-bar.scss',

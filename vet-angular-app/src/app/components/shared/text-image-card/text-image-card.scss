@@ -1,9 +1,18 @@
 .card-body{
-    display: flex;
-    justify-content: space-between;
-    width: 40rem;
+    width: auto;
+    padding-left: 2rem;
 }
 
-.card-img{
-    width: 20rem;
+.card-title{
+    font-weight: 800;
+    padding-left: 2rem;
 }
+
+.card-img-floating {
+    float: right;
+    max-width: 20rem;
+    object-fit: contain;
+    height: auto;
+    margin: 0 0 20px 25px;
+    border-radius: 8px;
+  }

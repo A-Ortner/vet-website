@@ -1,0 +1,15 @@
+[
+  {
+    "id": "1",
+    "title": "Willkommen",
+    "slug": "home",
+    "content": "assets/textcontent/home.md",
+    "image": "assets/images/HeidrunErnstOrtner.JPG"
+  },
+  {
+    "id": "2",
+    "title": "Über uns",
+    "slug": "ueber-uns",
+    "content": "assets/content/ueber_uns.md"
+  }
+]

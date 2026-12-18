@@ -1,9 +1,11 @@
-<div class="card">
+<div class="card-wrapper">
     @if (title()!='') {
-    <p class="card-title"> titulo</p>
+    <p class="card-title"> {{title()}}</p>
     }
-    <div class="card-body">
-    <p class="card-txt">{{text()}}</p>
-    <img class="card-img" src={{image()}} alt="Ernst und Heidi" >
+
+    <div class="card-body"> 
+    <img class="card-img-floating" src={{image()}} alt="Ernst und Heidi" >
+    <markdown class="card-txt" src="{{text()}}"></markdown>
+   
     </div>
 </div>
