@@ -2,12 +2,16 @@ import { Injectable, inject } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 
+export interface PageImage {
+  image: string;
+}
+
 export interface Page {
   id: string,
   title: string;
   slug: string;
   content: string;
-  image?: string;
+  images?: PageImage[];
 }
 
 @Injectable({

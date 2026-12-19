@@ -4,7 +4,8 @@
     "title": "Willkommen",
     "slug": "home",
     "content": "assets/textcontent/home.md",
-    "image": "assets/images/home/HeidrunErnstOrtner.jpg"
+    "images":[
+      { "image" : "assets/images/home/HeidrunErnstOrtner.jpg"}]
   },
   {
     "id": "2",
@@ -15,7 +16,7 @@
     { "content": "assets/textcontent/about_heidi.md" },
     { "content": "assets/textcontent/about_susanne.md"}
   ],
-    "image": [
+    "images": [
     { "image": "assets/images/about/Ernst.jpg" },
     { "image": "assets/images/about/Heidi.jpg" },
     { "image": "assets/images/about/Susanne.jpg"}
@@ -31,7 +32,19 @@
     "id": "4",
     "title": "Klein- und Heimtiere",
     "slug": "kleintiere",
-    "content": "assets/textcontent/kleintiere.md",
-    "image": "assets/images/kleintiere/Hasi.jpg"
+    "content": "assets/textcontent/pets.md",
+    "images": [
+      {"image": "assets/images/pets/Hasi.jpg"}
+    ]
+  },
+  {
+    "id": "5",
+    "title": "Pferde",
+    "slug": "pferde",
+    "content": "assets/textcontent/horses.md",
+    "images": [
+    { "image": "assets/images/horses/Pferd.jpg" },
+    { "image": "assets/images/horses/Pferd_Tierarzt.jpg" }
+  ]
   }
 ]

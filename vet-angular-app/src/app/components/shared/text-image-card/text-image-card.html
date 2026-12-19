@@ -4,7 +4,13 @@
     }
 
     <div class="card-body"> 
-    <img class="card-img-floating" src={{image()}} alt="Ernst und Heidi" >
+
+    <div class="img-wrapper">
+    @for (image of images(); track $index) {
+    <img class="card-img-floating" [src]=image.image [alt]="title()" >
+    }
+    </div>
+
     <markdown class="card-txt" src="{{text()}}"></markdown>
    
     </div>
