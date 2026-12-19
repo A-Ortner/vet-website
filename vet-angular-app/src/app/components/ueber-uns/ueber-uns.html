@@ -1,1 +1,24 @@
-<p>ueber-uns works!</p>
+<div class="container">
+    <div class="text-wrapper">
+
+@if(pageErnst$ | async; as pageErnst){
+<text-image-card class="welcome" [text] = "pageErnst.content" [images]="pageErnst.images" [imgWidth]="'15rem'"></text-image-card >
+}
+
+@if(pageHeidi$ | async; as pageHeidi){
+<text-image-card class="welcome" [text] = "pageHeidi.content" [images]="pageHeidi.images" [imgWidth]="'15rem'"></text-image-card >
+}
+
+@if(pageSusanne$ | async; as pageSusanne){
+<text-image-card class="welcome" [text] = "pageSusanne.content" [images]="pageSusanne.images" [imgWidth]="'15rem'"></text-image-card >
+}
+@if(pageGeneral$ | async; as pageGeneral){
+<text-image-card class="welcome" [text] = "pageGeneral.content"></text-image-card >
+}
+</div>
+
+
+<div class="vl"></div>
+<side-bar class="side-bar"></side-bar>
+</div>
+

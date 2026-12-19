@@ -1,0 +1,1 @@
+<b>Heidi, Ordinationshilfe</b> ist von Anbeginn eine starke Säule der Praxis als erste Ansprechpartnerin für eure Anliegen, kompetente Beraterin in der Hausapotheke und zuständig für alle „Nebensächlichkeiten“.

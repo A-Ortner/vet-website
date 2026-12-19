@@ -1,0 +1,1 @@
+<b>Ernst, Tierarzt</b> Nach dem Studium an der Veterinärmedizinischen Universität Wien arbeite ich in einer Gemischtpraxis im Waldviertel, später im steirischen Salzkammergut, ehe ich 2003 in meiner Pinzgauer Heimat meine eigene Praxis für Groß- und Kleintiere eröffne.

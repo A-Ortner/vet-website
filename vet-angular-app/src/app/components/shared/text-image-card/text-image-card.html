@@ -1,4 +1,5 @@
 <div class="card-wrapper">
+    
     @if (title()!='') {
     <p class="card-title"> {{title()}}</p>
     }
@@ -7,7 +8,7 @@
 
     <div class="img-wrapper">
     @for (image of images(); track $index) {
-    <img class="card-img-floating" [src]=image.image [alt]="title()" >
+    <img class="card-img-floating" [src]=image.image [alt]="title()" [style.width]="imgWidth()" >
     }
     </div>
 

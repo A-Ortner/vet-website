@@ -8,19 +8,37 @@
       { "image" : "assets/images/home/HeidrunErnstOrtner.jpg"}]
   },
   {
-    "id": "2",
-    "title": "Wir",
+    "id": "2.1",
+    "title": "Wir (Ernst)",
     "slug": "ueber-uns",
-    "content": [
-    { "content": "assets/textcontent/about_ernst.md" },
-    { "content": "assets/textcontent/about_heidi.md" },
-    { "content": "assets/textcontent/about_susanne.md"}
-  ],
+    "content": "assets/textcontent/about_us_ernst.md",
     "images": [
-    { "image": "assets/images/about/Ernst.jpg" },
-    { "image": "assets/images/about/Heidi.jpg" },
-    { "image": "assets/images/about/Susanne.jpg"}
+    { "image": "assets/images/about/Ernst_quadr.jpg" }
   ]
+  },
+  {
+    "id": "2.2",
+    "title": "Wir (Heidi)",
+    "slug": "ueber-uns",
+    "content": "assets/textcontent/about_us_heidi.md",
+    "images": [
+    { "image": "assets/images/about/Heidi_quadr.jpg" }
+  ]
+  },
+  {
+    "id": "2.3",
+    "title": "Wir (Susanne)",
+    "slug": "ueber-uns",
+    "content": "assets/textcontent/about_us_susanne.md",
+    "images": [
+    { "image": "assets/images/about/Susanne_quadr.jpg" }
+  ]
+  },
+  {
+    "id": "2.4",
+    "title": "Wir (Allgemein)",
+    "slug": "ueber-uns",
+    "content": "assets/textcontent/about_us_general.md"
   },
   {
     "id": "3",
@@ -56,5 +74,11 @@
     { "image": "assets/images/cattle/PinzgauerKuh.jpg" },
     { "image": "assets/images/cattle/Kuh_Tierarzt.jpg" }
   ]
+  },
+  {
+    "id": "7",
+    "title": "Impressum",
+    "slug": "impressum",
+    "content": "assets/textcontent/impressum.md"
   }
 ]

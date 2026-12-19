@@ -1,1 +1,6 @@
-<p>impressum works!</p>
+<div class="container">
+
+@if(page$ | async; as page){
+<text-image-card class="welcome" [text] = "page.content" [title]="page.title"></text-image-card >
+}
+</div>

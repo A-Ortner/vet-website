@@ -9,7 +9,7 @@
     padding-bottom: 3rem;
 }
 
-  .img-wrapper {
+.img-wrapper {
   float: right;
   clear: right;
   margin: 0 0 20px 25px;
@@ -18,9 +18,16 @@
 
 .card-img-floating {
   display: block;
-  width: 100%;
   height: auto;
   object-fit: contain;
   border-radius: 8px;
+  margin: 0.5rem;
+}
+
+.card-wrapper{
+  display: flow-root;
+}
+
+.card-txt{
   margin: 0.5rem;
 }
