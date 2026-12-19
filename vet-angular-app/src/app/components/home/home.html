@@ -4,6 +4,8 @@
 <text-image-card [text] = "page.content" [images]="page.images" [title]="page.title"></text-image-card >
 }
 
+@if(!isMobile()){
 <div class="vl"></div>
 <side-bar class="side-bar"></side-bar>
+}
 </div>

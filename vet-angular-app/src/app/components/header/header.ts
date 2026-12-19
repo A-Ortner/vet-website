@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { ResponsiveService } from '../../service/responsive.service';
 
 @Component({
   selector: 'app-header',
@@ -8,5 +9,7 @@ import { RouterLink } from '@angular/router';
   styleUrl: './header.scss',
 })
 export class Header {
+  private responsive = inject(ResponsiveService);
 
+  isMobile = this.responsive.isMobile;
 }

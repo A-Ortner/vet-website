@@ -1,3 +1,4 @@
+@media (min-width: 768px) {
 .header-content {
     width: 100%;
     height: 12rem;
@@ -6,13 +7,18 @@
     display: flex;
     align-items: end;
 }
+}
 
+
+@media (min-width: 768px) {
 .logo {
     width: auto;
     height: 8rem;
     margin: 2rem;
     border-radius: 8px;
 }
+}
+
 
 .menu-nav {
     background-color: rgba(238,238,34,0.37);
@@ -39,8 +45,49 @@
     text-decoration: none;
 }
 
-.icon {
-      width: 1em;
-      height: 1em;
-      vertical-align: -0.125em;
+
+//-------------------------------------- mobile view -------------------------------------------//
+
+.mobile-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+    margin: 1rem;
+    align-items: center;
+}
+
+.menu-nav-mobile{
+    background-color: rgba(238,238,34,0.37);
+    display: flex;
+    width: 70%;
+    margin-bottom: 2rem;
+    justify-content: space-around;
+    border-radius: 8px;
+
+    .burger-menu{
+        width: 4rem;
     }
+}
+
+@media (max-width: 767px) {
+.logo {
+    width: auto;
+    height: 6rem;
+    margin: auto;
+    border-radius: 8px;
+}}
+
+@media (max-width: 767px) {
+.header-content {
+    width: 100%;
+    background-image: url("../../../assets/images/Pinzgau.jpg");
+    background-color: #cccccc;
+    display: flex;
+    align-items: end;
+}
+
+.opening-hours{
+    background-color: red;
+    width: 8rem;
+}
+}
