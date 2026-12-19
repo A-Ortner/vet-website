@@ -12,6 +12,6 @@ import { map } from 'rxjs';
   styleUrl: './pferde.scss',
 })
 export class Pferde {
-private pageService = inject(PageService);
+ private pageService = inject(PageService);
  page$ = this.pageService.getPages().pipe(map(pages => pages.find(page => page.id === '5')));
 }

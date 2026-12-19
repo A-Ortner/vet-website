@@ -46,5 +46,15 @@
     { "image": "assets/images/horses/Pferd.jpg" },
     { "image": "assets/images/horses/Pferd_Tierarzt.jpg" }
   ]
+  },
+  {
+    "id": "6",
+    "title": "Großtiere",
+    "slug": "großtiere",
+    "content": "assets/textcontent/cattle.md",
+    "images": [
+    { "image": "assets/images/cattle/PinzgauerKuh.jpg" },
+    { "image": "assets/images/cattle/Kuh_Tierarzt.jpg" }
+  ]
   }
 ]

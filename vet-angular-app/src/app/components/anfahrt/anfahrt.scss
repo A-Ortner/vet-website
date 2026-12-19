@@ -1,0 +1,21 @@
+.container {
+  display: grid;
+  grid-template-columns: 3fr 0.1fr 0.9fr;
+  gap: 7rem;
+  padding: 5rem 3rem;
+}
+
+.side-bar{
+    justify-self: right;
+}
+
+.vl {
+  border-left: 6px solid green;
+  height: 100%;
+  border-radius: 8px;
+}
+
+.openstreetmap{
+    width : 50rem;
+    height: 40rem;
+}
