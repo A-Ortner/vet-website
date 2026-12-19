@@ -4,12 +4,34 @@
     "title": "Willkommen",
     "slug": "home",
     "content": "assets/textcontent/home.md",
-    "image": "assets/images/HeidrunErnstOrtner.JPG"
+    "image": "assets/images/home/HeidrunErnstOrtner.jpg"
   },
   {
     "id": "2",
-    "title": "Über uns",
+    "title": "Wir",
     "slug": "ueber-uns",
-    "content": "assets/content/ueber_uns.md"
+    "content": [
+    { "content": "assets/textcontent/about_ernst.md" },
+    { "content": "assets/textcontent/about_heidi.md" },
+    { "content": "assets/textcontent/about_susanne.md"}
+  ],
+    "image": [
+    { "image": "assets/images/about/Ernst.jpg" },
+    { "image": "assets/images/about/Heidi.jpg" },
+    { "image": "assets/images/about/Susanne.jpg"}
+  ]
+  },
+  {
+    "id": "3",
+    "title": "Anfahrt",
+    "slug": "anfahrt",
+    "content": "assets/anfahrt/anfahrt.md"
+  },
+  {
+    "id": "4",
+    "title": "Klein- und Heimtiere",
+    "slug": "kleintiere",
+    "content": "assets/textcontent/kleintiere.md",
+    "image": "assets/images/kleintiere/Hasi.jpg"
   }
 ]
