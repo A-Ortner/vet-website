@@ -15,11 +15,5 @@ export class Home {
    private pageService = inject(PageService);
 
  page$ = this.pageService.getPages().pipe(map(pages => pages.find(page => page.id === '1')));
-   //todo: remove later
-/*    page$ = this.pageService.getPages().pipe(
-  tap(pages => console.log('All pages:', pages)),
-  map(pages => pages.find(page => page.id === '1')),
-  tap(page => console.log('Filtered page:', page))  
-);*/
 
 }
