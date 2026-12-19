@@ -22,6 +22,6 @@ export class PageService {
   private http = inject(HttpClient);
 
   getPages(): Observable<Page[]> {
-    return this.http.get<Page[]>('/assets/pages.json');
+    return this.http.get<Page[]>('assets/pages.json');
   }
 }
